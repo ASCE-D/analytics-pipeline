@@ -1,0 +1,62 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# Virtual environment
+.venv/
+env/
+venv/
+
+# Distribution / packaging
+*.egg-info/
+*.egg
+dist/
+build/
+
+# Logs and local databases
+*.log
+logs/
+dbt.log
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints
+
+# DBT artifacts
+dbt_project/target/
+dbt_project/dbt_packages/
+dbt_packages/
+
+# Python-specific caches
+*.cache
+*.coverage
+.coverage.*
+.cache/
+.pytest_cache/
+
+# VSCode or JetBrains
+.vscode/
+.idea/
+
+# Environment variables / secrets
+.env
+.env.*
+
+# Streamlit config
+.streamlit/config.toml
+
+# Swagger static files (if generated)
+fastapi/app/static/*.js
+fastapi/app/static/*.css
+
+# Compiled DBT files
+dbt_project/models/**/__pycache__/
+
+# Other compiled Python files
+fastapi/**/__pycache__/
+streamlit/**/__pycache__/

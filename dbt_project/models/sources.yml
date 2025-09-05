@@ -1,0 +1,9 @@
+sources:
+  - name: raw
+    schema: raw
+    tables:
+      - name: customers
+      - name: orders
+      - name: order_details
+      - name: products
+      - name: categories
